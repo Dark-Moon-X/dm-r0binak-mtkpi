@@ -41,6 +41,7 @@ For convenience, I also have made a list of all possible tools that can be usefu
 - [linuxprivchecker](https://github.com/sleventyeleven/linuxprivchecker)
 - [deepce](https://github.com/stealthcopter/deepce)
 - [helm](https://helm.sh)
+- [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Open source (GPL-3.0) autonomous AI penetration testing platform covering web, API, Active Directory and Kubernetes.
 - [kube-hunter](https://github.com/aquasecurity/kube-hunter)
 - [kube-bench](https://github.com/aquasecurity/kube-bench)
 - [DDexec](https://github.com/carlospolop/DDexec)
